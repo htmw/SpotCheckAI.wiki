@@ -7,7 +7,9 @@
 ## Contributors
 
 Rafferty Leung
+
 MS Computer Science
+
 rl29352n@pace.edu
 
 ## Product Design
@@ -19,7 +21,9 @@ Server Side:
 ## Technologies Employed
 
 Client Side Technology Stack: HTML, CSS, JavaScript, React, Ionic, Capacitor, Cordova, Axios
+
 Server Side Technology Stack: Python, Django, Django REST Framework, Tensorflow, Keras API, [AWS S3]
+
 Other Technologies Used: Selenium, Pylint, Eslint, GitHub, Git, VSCode, MFA (Authenticator)
 
 ## Deliverables and Documentation
