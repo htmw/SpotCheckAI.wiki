@@ -1,5 +1,7 @@
 # SpotCheckAI - Pace University Capstone Project
 
+<img src="insert_logo_here" width="650px" />
+
 ***
 
 ## Project Description
