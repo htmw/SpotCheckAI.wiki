@@ -32,7 +32,7 @@ Server Side:
 
 For icons please refer - https://devicon.dev 
 
-#### Client Side:
+#### Client Side
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML" alt="HTML" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>&nbsp;
@@ -41,7 +41,7 @@ For icons please refer - https://devicon.dev
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" title="Ionic" alt="Ionic" width="120" height="120"/>&nbsp;
 Capacitor, Cordova, Axios
 
-#### Server Side:
+#### Server Side
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" title="Django" alt="Django" width="120" height="120"/>&nbsp; 
@@ -49,7 +49,7 @@ Capacitor, Cordova, Axios
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>&nbsp;
 Keras, AWS S3
 
-#### Other Technologies Used:
+#### Other Technologies Used
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" title="Selenium" alt="Selenium" width="120" height="120"/>&nbsp;
 <img src="https://raw.githubusercontent.com/PyCQA/pylint/main/doc/logo.svg" title="Pylint" alt="Pylint" width="120" height="120"/>&nbsp;
