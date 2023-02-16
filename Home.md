@@ -1,10 +1,10 @@
-# Project Name - Pace University Capstone Project
+# SpotCheckAI - Pace University Capstone Project
 
 ***
 
 ## Project Description
 
-(Project Title) is a full-stack progressive web application (PWA) that can identify suspicious skin lesions as benign or cancerous. Users upload an image to the website and based on the Convolutional Neural Network Model, it will give a percentage of certainty that the model thinks is cancerous or benign. 
+SpotCheckAI is a full-stack progressive web application (PWA) that can identify suspicious skin lesions as benign or cancerous. Users upload an image to the website and based on the Convolutional Neural Network Model, it will give a percentage of certainty that the model thinks is cancerous or benign. 
 ***
 
 ## Contributors
