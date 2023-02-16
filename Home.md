@@ -1,31 +1,131 @@
-# Project Title - Pace University Capstone Project
+# Project Name - Pace University Capstone Project
+
+***
 
 ## Project Description
 
 (Project Title) is a full-stack progressive web application (PWA) that can identify suspicious skin lesions as benign or cancerous. Users upload an image to the website and based on the Convolutional Neural Network Model, it will give a percentage of certainty that the model thinks is cancerous or benign. 
+***
 
 ## Contributors
 
-Rafferty Leung
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rafferty Leung(<a href="mailto:student pace email id">rl29352n@pace.edu</a>)</td>
+  </tr>
+</table>
 
-MS Computer Science
+***
 
-rl29352n@pace.edu
+## Project Design
 
-## Product Design
 
-Client Side: 
+An overview of how you are going to implement this project goes here
 
-Server Side:
+Client Side:
 
-## Technologies Employed
+Server Side: 
 
-Client Side Technology Stack: HTML, CSS, JavaScript, React, Ionic, Capacitor, Cordova, Axios
+***
 
-Server Side Technology Stack: Python, Django, Django REST Framework, Tensorflow, Keras API, [AWS S3]
+### Languages and Tools
 
-Other Technologies Used: Selenium, Pylint, Eslint, GitHub, Git, VSCode, MFA (Authenticator)
+For icons please refer - https://devicon.dev 
 
-## Deliverables and Documentation
+#### Client Side:
 
-Deliverable 1:
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML" alt="HTML" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="Javascript" alt="Javascript" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" title="Ionic" alt="Ionic" width="120" height="120"/>&nbsp;
+Capacitor, Cordova, Axios
+
+#### Server Side:
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" title="Django" alt="Django" width="120" height="120"/>&nbsp; 
+<img src="https://www.django-rest-framework.org/img/logo.png" title="Django REST Framework" alt="Django REST Framework" width="240" height="120"/>&nbsp; 
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>&nbsp;
+Keras, AWS S3
+
+#### Other Technologies Used:
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" title="Selenium" alt="Selenium" width="120" height="120"/>&nbsp;
+<img src="https://raw.githubusercontent.com/PyCQA/pylint/main/doc/logo.svg" title="Pylint" alt="Pylint" width="120" height="120"/>&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/ESLint_logo.svg/648px-ESLint_logo.svg.png?20211012234406" title="Eslint" alt="Eslint" width="120" height="120"/>&nbsp;
+GitHub, Git, VSCode, MFA (Authenticator)
+
+***
+
+## Project Name Final Application Artifacts
+
+### Final MVP Demo
+
+[Watch Project Name MVP Demo]()
+
+### Application Manuals
+
+#### Deployment Manual
+
+[View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
+
+#### API Documentation
+
+[View API Documentation]() | [View API Documentation as PDF]() | <a id="raw-url" href="">Download API Documentation as Word Document</a>
+
+#### Project Name Technical Paper
+
+[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+
+***
+
+
+## CS691 - Spring 2023 Deliverables
+
+
+### Presentations (Sprint Reviews)
+
+1. [Watch Deliverable 1 Presentation Video]() 
+<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch MVP Demo]()
+
+
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Burndown Chart and Completed Tasks]()
+
+### Team Working Agreement
+
+[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+
+
+***
+
+### Architecture Diagram
+
+[Conceptual Architecture Diagram]()| [Sequence Diagram]() | [Class Diagram (UML Diagram)]() | [Use Case Diagram ]()
+
+***
+
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/> 
+[Persona 3]()
+
+
+### User Stories
+
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+### Acceptance Criteria
+[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
