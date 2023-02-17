@@ -27,7 +27,11 @@ An overview of how you are going to implement this project goes here
 Client Side:
 
 Server Side: 
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/admin-login.png" width="650px" />
+
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/admin-login.png" width="400px" />
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/admin-interface.png" width="400px" />
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/upload-backend.png" width="400px" />
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/result-backend.png" width="400px" />
 
 
 ***
