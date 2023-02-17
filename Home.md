@@ -13,7 +13,7 @@ SpotCheckAI is a full-stack progressive web application (PWA) that can identify 
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/headshot.png" width="250"><br />Rafferty Leung(<a href="mailto:student pace email id">rl29352n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/headshot.png" width="250"><br />Rafferty Leung(<a href="mailto:rl29352n@pace.edu">rl29352n@pace.edu</a>)<br /><a href="https://www.rafferty-leung.com/">https://www.rafferty-leung.com/</a></td>
   </tr>
 </table>
 
