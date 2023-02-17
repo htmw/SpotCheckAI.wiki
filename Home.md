@@ -1,6 +1,6 @@
 # SpotCheckAI - Pace University Capstone Project
 
-<img src="insert_logo_here" width="650px" />
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/logos/SpotCheckAI%20Logo.png" width="650px" />
 
 ***
 
@@ -13,7 +13,7 @@ SpotCheckAI is a full-stack progressive web application (PWA) that can identify 
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rafferty Leung(<a href="mailto:student pace email id">rl29352n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/headshot.png" width="250"><br />Rafferty Leung(<a href="mailto:student pace email id">rl29352n@pace.edu</a>)</td>
   </tr>
 </table>
 
