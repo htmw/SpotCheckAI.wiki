@@ -59,6 +59,7 @@ For icons please refer - https://devicon.dev
 <img src="https://seeklogo.com/images/N/numpy-logo-479C24EC79-seeklogo.com.png" title="NumPy" alt="NumPy" width="120" height="120"/>&nbsp;
 <img src="https://seeklogo.com/images/M/matplotlib-logo-7676870AC0-seeklogo.com.png" title="Matplotlib" alt="Matplotlib" width="120" height="120"/>&nbsp;
 <img src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_no_text_.png" title="OpenCV" alt="OpenCV" width="120" height="120"/>&nbsp;
+<img src="https://raw.githubusercontent.com/python-pillow/pillow-logo/main/pillow-logo-248x250.png" title="Pillow" alt="Pillow" width="120" height="120"/>&nbsp;
 
 
 #### Other Technologies Used
