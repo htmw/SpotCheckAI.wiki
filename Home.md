@@ -55,6 +55,7 @@ Capacitor, Cordova, Axios
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" title="Django" alt="Django" width="120" height="120"/>&nbsp; 
 <img src="https://www.django-rest-framework.org/img/logo.png" title="Django REST Framework" alt="Django REST Framework" width="240" height="120"/>&nbsp; 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>&nbsp;
+
 Keras, AWS S3
 
 #### Other Technologies Used
@@ -62,7 +63,8 @@ Keras, AWS S3
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" title="Selenium" alt="Selenium" width="120" height="120"/>&nbsp;
 <img src="https://raw.githubusercontent.com/PyCQA/pylint/main/doc/logo.svg" title="Pylint" alt="Pylint" width="120" height="120"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/ESLint_logo.svg/648px-ESLint_logo.svg.png?20211012234406" title="Eslint" alt="Eslint" width="120" height="120"/>&nbsp;
-GitHub, Git, VSCode, MFA (Authenticator)
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Google_Authenticator_for_Android_icon.svg" title="Google Authenticator" alt="Google Authenticator" width="120" height="120"/>&nbsp;
+GitHub, Git, VSCode
 
 ***
 
