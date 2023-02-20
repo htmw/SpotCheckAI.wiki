@@ -47,7 +47,7 @@ For icons please refer - https://devicon.dev
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="Javascript" alt="Javascript" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" title="Ionic" alt="Ionic" width="120" height="120"/>&nbsp;
-<img src="https://avatars.githubusercontent.com/u/32372333?s=200&v=4" title="Axios" alt="Axios" width="120" height="120"/>&nbsp;
+<img src="https://user-images.githubusercontent.com/43313420/105893220-1bae8780-6013-11eb-87be-eeac845ecc6f.png" title="Axios" alt="Axios" width="120" height="120"/>&nbsp;
 
 #### Server Side
 
@@ -55,8 +55,11 @@ For icons please refer - https://devicon.dev
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" title="Django" alt="Django" width="120" height="120"/>&nbsp; 
 <img src="https://www.django-rest-framework.org/img/logo.png" title="Django REST Framework" alt="Django REST Framework" width="240" height="120"/>&nbsp; 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Keras_logo.svg/1200px-Keras_logo.svg.png" title="Keras" alt="Keras" width="120" height="120"/>&nbsp;
+<img src="https://seeklogo.com/images/N/numpy-logo-479C24EC79-seeklogo.com.png" title="NumPy" alt="NumPy" width="120" height="120"/>&nbsp;
+<img src="https://seeklogo.com/images/M/matplotlib-logo-7676870AC0-seeklogo.com.png" title="Matplotlib" alt="Matplotlib" width="120" height="120"/>&nbsp;
+<img src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_no_text_.png" title="OpenCV" alt="OpenCV" width="120" height="120"/>&nbsp;
 
-Keras, AWS S3
 
 #### Other Technologies Used
 
@@ -64,7 +67,14 @@ Keras, AWS S3
 <img src="https://raw.githubusercontent.com/PyCQA/pylint/main/doc/logo.svg" title="Pylint" alt="Pylint" width="120" height="120"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/ESLint_logo.svg/648px-ESLint_logo.svg.png?20211012234406" title="Eslint" alt="Eslint" width="120" height="120"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Google_Authenticator_for_Android_icon.svg" title="Google Authenticator" alt="Google Authenticator" width="120" height="120"/>&nbsp;
-GitHub, Git, VSCode
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="Github" alt="Github" width="120" height="120"/>&nbsp;
+https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css
+<img src="ps://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="120" height="120"/>&nbsp;
+https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="Visual Studio Code" alt="Visual Studio Code" width="120" height="120"/>&nbsp;
+<img src="https://colab.research.google.com/img/colab_favicon_256px.png" title="Google Colab" alt="Google Colab" width="120" height="120"/>&nbsp;
+
+
 
 ***
 
