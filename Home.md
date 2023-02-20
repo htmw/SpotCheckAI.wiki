@@ -68,9 +68,7 @@ For icons please refer - https://devicon.dev
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/ESLint_logo.svg/648px-ESLint_logo.svg.png?20211012234406" title="Eslint" alt="Eslint" width="120" height="120"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Google_Authenticator_for_Android_icon.svg" title="Google Authenticator" alt="Google Authenticator" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="Github" alt="Github" width="120" height="120"/>&nbsp;
-https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css
 <img src="ps://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="120" height="120"/>&nbsp;
-https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="Visual Studio Code" alt="Visual Studio Code" width="120" height="120"/>&nbsp;
 <img src="https://colab.research.google.com/img/colab_favicon_256px.png" title="Google Colab" alt="Google Colab" width="120" height="120"/>&nbsp;
 
