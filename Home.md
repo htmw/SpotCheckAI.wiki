@@ -47,7 +47,7 @@ For icons please refer - https://devicon.dev
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" title="Javascript" alt="Javascript" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" title="Ionic" alt="Ionic" width="120" height="120"/>&nbsp;
-Capacitor, Cordova, Axios
+<img src="https://avatars.githubusercontent.com/u/32372333?s=200&v=4" title="Axios" alt="Axios" width="120" height="120"/>&nbsp;
 
 #### Server Side
 
