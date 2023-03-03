@@ -119,13 +119,9 @@ For icons please refer - https://devicon.dev
 
 ### Sprint Burndown Charts and Completed Tasks
 
-[Sprint 1 Burndown Charts]()
-<br/>
-[Sprint 1 Completed Tasks]()
+[Sprint 1 Burndown Charts]() | [Sprint 1 Completed Tasks]()
 <br/> 
-[Sprint 2 Burndown Charts]()
-<br/> 
-[Sprint 2 Completed Tasks]()
+[Sprint 2 Burndown Charts]() | [Sprint 2 Completed Tasks]()
 
 ### Team Working Agreement
 
