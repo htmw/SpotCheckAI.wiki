@@ -138,7 +138,7 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%201.pptx)
 <br/>
 [Persona 2]()
 <br/> 
