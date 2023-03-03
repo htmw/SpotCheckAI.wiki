@@ -140,9 +140,9 @@ For icons please refer - https://devicon.dev
 ### Product Personas
 [Persona 1](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%201.pptx)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%202.pptx)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%203.pptx)
 
 
 ### User Stories
