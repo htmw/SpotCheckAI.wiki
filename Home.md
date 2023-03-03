@@ -119,7 +119,8 @@ For icons please refer - https://devicon.dev
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Burndown Chart and Completed Tasks]()
+1. [Sprint 1 Burndown Charts] () | [Sprint 1 Completed Tasks] ()
+2. [Sprint 2 Burndown Charts] () | [Sprint 2 Completed Tasks] ()
 
 ### Team Working Agreement
 
@@ -130,7 +131,7 @@ For icons please refer - https://devicon.dev
 
 ### Architecture Diagram
 
-[Conceptual Architecture Diagram]()| [Sequence Diagram]() | [Class Diagram (UML Diagram)]() | [Use Case Diagram ]()
+[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg)| [Sequence Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg)
 
 ***
 
