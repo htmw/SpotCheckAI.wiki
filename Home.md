@@ -25,10 +25,11 @@ SpotCheckAI is a full-stack progressive web application (PWA) that can identify 
 An overview of how you are going to implement this project goes here
 
 Client Side:
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Home%20Page.png" width="400px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Menu.png" width="400px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Form-1.png" width="400px" />
-<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Form-2.png" width="400px" />
+
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Home%20Page.png" width="200px" />
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Menu.png" width="200px" />
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Form-1.png" width="200px" />
+<img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Form-2.png" width="200px" />
 
 
 Server Side: 
