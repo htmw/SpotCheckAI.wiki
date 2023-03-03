@@ -91,11 +91,11 @@ For icons please refer - https://devicon.dev
 
 ### Application Manuals
 
-#### Deployment Manual
+#### Deployment Manual (Sprint 2)
 
 [View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
 
-#### API Documentation
+#### API Documentation (Sprint 2)
 
 [View API Documentation]() | [View API Documentation as PDF]() | <a id="raw-url" href="">Download API Documentation as Word Document</a>
 
