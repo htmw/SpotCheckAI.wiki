@@ -84,11 +84,11 @@ An overview of how you are going to implement this project goes here
 
 ***
 
-## Project Name Final Application Artifacts
+## SpotCheckAI Final Application Artifacts
 
 ### Final MVP Demo
 
-[Watch Project Name MVP Demo](https://youtu.be/LEKiQF-oiPE)
+[Watch SpotCheckAI MVP Demo](https://youtu.be/LEKiQF-oiPE)
 
 
 ### Application Manuals
@@ -101,7 +101,7 @@ An overview of how you are going to implement this project goes here
 
 [View API Documentation]() | [View API Documentation as PDF]() | <a id="raw-url" href="">Download API Documentation as Word Document</a>
 
-#### Project Name Technical Paper
+#### SpotCheckAI Technical Paper
 
 [View Technical Paper as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
