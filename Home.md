@@ -147,14 +147,14 @@ An overview of how you are going to implement this project goes here
 [Persona 3](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%203.pptx)
 
 
-### User Stories [INC]
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+### User Stories
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Stories.xlsx">Download User Stories as Excel Workbook</a>
 
-### Acceptance Criteria [INC]
-[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+### Acceptance Criteria
+[View Acceptance Criteria as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
-### Application Test Cases [INC]
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+### Application Test Cases
+[View Test Cases PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases%20-%20Sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases%20-%20Sprint%201.xlsx">Download Test Cases as Excel Workbook</a>
 
 ### Project Description
 [View Project Description PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.docx">Download Project Description as Word Document</a>
