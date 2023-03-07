@@ -100,7 +100,7 @@ An overview of how you are going to implement this project goes here
 
 #### Project Name Technical Paper
 
-[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
 ***
 
@@ -109,14 +109,14 @@ An overview of how you are going to implement this project goes here
 
 
 ### Presentations (Sprint Reviews)
-
+[PResentation video INC]
 1. [Watch Deliverable 1 Presentation Video]() 
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch MVP Demo]()
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
 
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Charts and Completed Tasks [INC]
 
 [Sprint 1 Burndown Charts]() | [Sprint 1 Completed Tasks]()
 <br/> 
@@ -124,14 +124,15 @@ An overview of how you are going to implement this project goes here
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
 
 ### Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg)| [Sequence Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg)
+[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg)| [Sequence Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg)|[Use Case Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Use%20Case%20Diagram.jpg)|[Class Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Class%20Diagram%20-%20Django%20Models.png)
+
 
 ***
 
@@ -146,15 +147,15 @@ An overview of how you are going to implement this project goes here
 [Persona 3](https://github.com/htmw/2023S-Leung/blob/main/documents/personas/Persona%203.pptx)
 
 
-### User Stories
+### User Stories [INC]
 [View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
 
-### Acceptance Criteria
+### Acceptance Criteria [INC]
 [View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
 
-### Application Test Cases
+### Application Test Cases [INC]
 [View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
 
 ### Project Description
-[View Project Description PDF]() | <a id="raw-url" href="">Download Project Description as Word Document</a>
+[View Project Description PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.docx">Download Project Description as Word Document</a>
 
