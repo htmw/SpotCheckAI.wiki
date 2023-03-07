@@ -43,8 +43,6 @@ An overview of how you are going to implement this project goes here
 
 ### Languages and Tools
 
-For icons please refer - https://devicon.dev 
-
 #### Client Side
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" title="HTML" alt="HTML" width="120" height="120"/>&nbsp;
@@ -87,7 +85,8 @@ For icons please refer - https://devicon.dev
 
 ### Final MVP Demo
 
-[Watch Project Name MVP Demo]()
+[Watch Project Name MVP Demo](https://youtu.be/LEKiQF-oiPE)
+
 
 ### Application Manuals
 
