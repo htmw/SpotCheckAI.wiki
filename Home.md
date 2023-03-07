@@ -112,8 +112,8 @@ An overview of how you are going to implement this project goes here
 
 
 ### Presentations (Sprint Reviews)
-[PResentation video INC]
-1. [Watch Deliverable 1 Presentation Video]() 
+
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/77XybAKIHuQ) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
