@@ -131,7 +131,7 @@ An overview of how you are going to implement this project goes here
 
 ### Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg)| [Sequence Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg)|[Use Case Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Use%20Case%20Diagram.jpg)|[Class Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Class%20Diagram%20-%20Django%20Models.png)
+[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg) | [Sequence Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg) | [Use Case Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Use%20Case%20Diagram.jpg)  [Class Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Class%20Diagram%20-%20Django%20Models.png)
 
 
 ***
