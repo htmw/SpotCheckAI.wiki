@@ -148,7 +148,6 @@ For icons please refer - https://devicon.dev
 
 
 ### User Stories
-
 [View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
@@ -156,3 +155,7 @@ For icons please refer - https://devicon.dev
 
 ### Application Test Cases
 [View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+
+### Project Description
+[View Project Description PDF]() | <a id="raw-url" href="">Download Project Description as Word Document</a>
+
