@@ -119,9 +119,9 @@ An overview of how you are going to implement this project goes here
 <br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
 
 
-### Sprint Burndown Charts and Completed Tasks [INC]
+### Sprint Burndown Charts and Completed Tasks
 
-[Sprint 1 Burndown Charts]() | [Sprint 1 Completed Tasks]()
+[Sprint 1 Burndown Charts](https://github.com/htmw/SpotCheckAI/blob/main/documents/Burndown%20Charts.pdf) | [Sprint 1 Completed Tasks](https://github.com/htmw/SpotCheckAI/blob/main/documents/Completed%20Tasks%20-%20Sprint%201.pdf)
 <br/> 
 [Sprint 2 Burndown Charts]() | [Sprint 2 Completed Tasks]()
 
