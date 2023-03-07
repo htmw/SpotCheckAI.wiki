@@ -7,6 +7,9 @@
 ## Project Description
 
 SpotCheckAI is a full-stack progressive web application (PWA) that can identify suspicious skin lesions as benign or cancerous. Users upload an image to the website and based on the Convolutional Neural Network Model, it will give a percentage of certainty that the model thinks is cancerous or benign. 
+
+[View Project Description PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.docx">Download Project Description as Word Document</a>
+
 ***
 
 ## Contributors
@@ -155,7 +158,4 @@ An overview of how you are going to implement this project goes here
 
 ### Application Test Cases
 [View Test Cases PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases%20-%20Sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases%20-%20Sprint%201.xlsx">Download Test Cases as Excel Workbook</a>
-
-### Project Description
-[View Project Description PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.docx">Download Project Description as Word Document</a>
 
