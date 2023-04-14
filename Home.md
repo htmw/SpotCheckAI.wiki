@@ -8,6 +8,8 @@
 
 SpotCheckAI is a full-stack progressive web application (PWA) that can identify suspicious skin lesions as benign or cancerous. Users upload an image to the website and based on the Convolutional Neural Network Model, it will give a percentage of certainty that the model thinks is cancerous or benign. 
 
+SpotCheckAI's chatbot is powered by OpenAI's GPT-3 model and can answer questions regarding the result recieved or the website.
+
 [View Project Description PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.docx">Download Project Description as Word Document</a>
 
 ***
