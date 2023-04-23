@@ -97,7 +97,11 @@ An overview of how you are going to implement this project goes here
 
 ### Application Manuals
 
-#### Deployment Manual (Sprint 2)
+#### Installation Manual (Sprint 2)
+
+[View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
+
+#### User Guide (Sprint 2)
 
 [View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
 
