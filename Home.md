@@ -12,6 +12,8 @@ SpotCheckAI's chatbot is powered by OpenAI's GPT-3 model and can answer question
 
 [View Project Description PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Project%20Description.docx">Download Project Description as Word Document</a>
 
+<a id="raw-url" href="https://raleung2-capstone-spotcheckai.web.app/">View SpotCheckAI's Website</a>
+
 ***
 
 ## Contributors
