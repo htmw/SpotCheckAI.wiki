@@ -73,6 +73,7 @@ An overview of how you are going to implement this project goes here
 <img src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_no_text_.png" title="OpenCV" alt="OpenCV" width="120" height="120"/>&nbsp;
 <img src="https://raw.githubusercontent.com/python-pillow/pillow-logo/main/pillow-logo-248x250.png" title="Pillow" alt="Pillow" width="120" height="120"/>&nbsp;
 <img src="https://seeklogo.com/images/O/open-ai-logo-8B9BFEDC26-seeklogo.com.png" title="OpenAI" alt="OpenAI" width="120" height="120"/>&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Google_Authenticator_for_Android_icon.svg" title="Google Authenticator" alt="Google Authenticator" width="120" height="120"/>&nbsp;
 
 
 #### Other Technologies Used
@@ -80,7 +81,6 @@ An overview of how you are going to implement this project goes here
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" title="Selenium" alt="Selenium" width="120" height="120"/>&nbsp;
 <img src="https://raw.githubusercontent.com/PyCQA/pylint/main/doc/logo.svg" title="Pylint" alt="Pylint" width="120" height="120"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/ESLint_logo.svg/648px-ESLint_logo.svg.png?20211012234406" title="Eslint" alt="Eslint" width="120" height="120"/>&nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Google_Authenticator_for_Android_icon.svg" title="Google Authenticator" alt="Google Authenticator" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" title="Github" alt="Github" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" title="Git" alt="Git" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" title="Visual Studio Code" alt="Visual Studio Code" width="120" height="120"/>&nbsp;
