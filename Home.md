@@ -87,6 +87,7 @@ An overview of how you are going to implement this project goes here
 <img src="https://colab.research.google.com/img/colab_favicon_256px.png" title="Google Colab" alt="Google Colab" width="120" height="120"/>&nbsp;
 <img src="https://cdn-icons-png.flaticon.com/512/5968/5968875.png" title="Jira" alt="Jira" width="120" height="120"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Photopea_logo.svg/1200px-Photopea_logo.svg.png" title="Photopea" alt="Photopea" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>&nbsp;
 
 ***
 
