@@ -99,11 +99,11 @@ An overview of how you are going to implement this project goes here
 
 #### Installation Manual (Sprint 2)
 
-[View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
+[View Installation Manual as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Installation%20Manual.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Installation%20Manual.docx">Download Installation Manual as Word Document</a>
 
 #### User Guide (Sprint 2)
 
-[View Deployment Manual]() | [View Deployment Manual as PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
+[View User Guide as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Guide.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Guide.docx">Download User Guide as Word Document</a>
 
 #### API Documentation (Sprint 2)
 
