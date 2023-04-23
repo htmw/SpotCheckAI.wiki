@@ -74,6 +74,7 @@ An overview of how you are going to implement this project goes here
 <img src="https://raw.githubusercontent.com/python-pillow/pillow-logo/main/pillow-logo-248x250.png" title="Pillow" alt="Pillow" width="120" height="120"/>&nbsp;
 <img src="https://seeklogo.com/images/O/open-ai-logo-8B9BFEDC26-seeklogo.com.png" title="OpenAI" alt="OpenAI" width="120" height="120"/>&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Google_Authenticator_for_Android_icon.svg" title="Google Authenticator" alt="Google Authenticator" width="120" height="120"/>&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Sqlite-square-icon.svg/256px-Sqlite-square-icon.svg.png?20130711220928" title="SQLite" alt="SQLite" width="120" height="120"/>&nbsp;
 
 
 #### Other Technologies Used
