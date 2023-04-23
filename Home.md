@@ -69,6 +69,7 @@ An overview of how you are going to implement this project goes here
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Keras_logo.svg/1200px-Keras_logo.svg.png" title="Keras" alt="Keras" width="120" height="120"/>&nbsp;
 <img src="https://seeklogo.com/images/N/numpy-logo-479C24EC79-seeklogo.com.png" title="NumPy" alt="NumPy" width="120" height="120"/>&nbsp;
 <img src="https://seeklogo.com/images/M/matplotlib-logo-7676870AC0-seeklogo.com.png" title="Matplotlib" alt="Matplotlib" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" title="Pandas" alt="Pandas" width="120" height="120"/>&nbsp;
 <img src="https://opencv.org/wp-content/uploads/2020/07/OpenCV_logo_no_text_.png" title="OpenCV" alt="OpenCV" width="120" height="120"/>&nbsp;
 <img src="https://raw.githubusercontent.com/python-pillow/pillow-logo/main/pillow-logo-248x250.png" title="Pillow" alt="Pillow" width="120" height="120"/>&nbsp;
 
