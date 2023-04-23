@@ -105,9 +105,9 @@ An overview of how you are going to implement this project goes here
 
 [View User Guide as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Guide.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/User%20Guide.docx">Download User Guide as Word Document</a>
 
-#### API Documentation (Sprint 2)
+#### API Documentation
 
-[View API Documentation]() | [View API Documentation as PDF]() | <a id="raw-url" href="">Download API Documentation as Word Document</a>
+[View API Documentation as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/API%20Guide.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/API%20Guide.docx">Download API Documentation as Word Document</a>
 
 #### SpotCheckAI Technical Paper
 
