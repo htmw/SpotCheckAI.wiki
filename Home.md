@@ -37,14 +37,16 @@ An overview of how you are going to implement this project goes here
 <img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Menu.png" width="200px" />
 <img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Form-1.png" width="200px" />
 <img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/frontend/Form-2.png" width="200px" />
+<img src="https://raw.githubusercontent.com/htmw/SpotCheckAI/main/documents/images/screenshots/frontend/Chatbot.png" width="200px" />
 
 ### Server Side
 
 <img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/admin-login.png" width="400px" />
 <img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/admin-interface.png" width="400px" />
+<img src="https://raw.githubusercontent.com/htmw/SpotCheckAI/main/documents/images/screenshots/backend/admin-interface-chatbot.png" width="400px" />
 <img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/upload-backend.png" width="400px" />
 <img src="https://raw.githubusercontent.com/htmw/2023S-Leung/main/documents/images/screenshots/backend/result-backend.png" width="400px" />
-
+<img src="https://raw.githubusercontent.com/htmw/SpotCheckAI/main/documents/images/screenshots/backend/chatbot.png" width="400px" />
 
 ***
 
@@ -130,12 +132,17 @@ An overview of how you are going to implement this project goes here
 <br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
 
+1. [Watch Deliverable 2 Presentation Video](https://youtu.be/qCm0-tPQVZQ) 
+<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
+
 
 ### Sprint Burndown Charts and Completed Tasks
 
-[Sprint 1 Burndown Charts](https://github.com/htmw/SpotCheckAI/blob/main/documents/Burndown%20Charts.pdf) | [Sprint 1 Completed Tasks](https://github.com/htmw/SpotCheckAI/blob/main/documents/Completed%20Tasks%20-%20Sprint%201.pdf)
+[Sprint 1 Burndown Charts](https://github.com/htmw/SpotCheckAI/blob/main/documents/Burndown%20Charts.pdf) | [Sprint 1 Completed Tasks](https://github.com/htmw/SpotCheckAI/blob/main/documents/Completed%20Tasks.pdf)
 <br/> 
-[Sprint 2 Burndown Charts]() | [Sprint 2 Completed Tasks]()
+[Sprint 2 Burndown Charts](https://github.com/htmw/SpotCheckAI/blob/main/documents/Burndown%20Charts.pdf) | [Sprint 2 Completed Tasks](https://github.com/htmw/SpotCheckAI/blob/main/documents/Completed%20Tasks.pdf)
 
 ### Team Working Agreement
 
@@ -146,7 +153,7 @@ An overview of how you are going to implement this project goes here
 
 ### Architecture Diagram
 
-[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg) | [Sequence Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg) | [Use Case Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Use%20Case%20Diagram.jpg) | [Class Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Class%20Diagram%20-%20Django%20Models.png)
+[Conceptual Architecture Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/Architecture%20Diagram.jpg) | [Sequence Diagram](https://github.com/htmw/2023S-Leung/blob/main/documents/images/diagrams/User%20Sequence%20Diagram.jpg) | [Use Case Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Use%20Case%20Diagram.jpg) | [Class Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Class%20Diagram%20-%20Django%20Models.png) | [Process Flow Diagram](https://github.com/htmw/SpotCheckAI/blob/main/documents/images/diagrams/Process%20Flow%20-%20Chatbot.jpg)
 
 
 ***
@@ -169,5 +176,5 @@ An overview of how you are going to implement this project goes here
 [View Acceptance Criteria as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases%20-%20Sprint%201.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases%20-%20Sprint%201.xlsx">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases.pdf) | <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/Testcases.xlsx">Download Test Cases as Excel Workbook</a>
 
