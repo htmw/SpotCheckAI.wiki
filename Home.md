@@ -133,8 +133,8 @@ An overview of how you are going to implement this project goes here
 <br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
 
 1. [Watch Deliverable 2 Presentation Video](https://youtu.be/qCm0-tPQVZQ) 
-<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%201%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%202%20Presentation.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%202%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
 
 
