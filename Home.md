@@ -98,7 +98,7 @@ An overview of how you are going to implement this project goes here
 
 ### Final MVP Demo
 
-[Watch SpotCheckAI MVP Demo](https://youtu.be/LEKiQF-oiPE)
+[Watch SpotCheckAI MVP Demo](https://youtu.be/ZlA84M-7EZ8)
 
 
 ### Application Manuals
@@ -135,7 +135,7 @@ An overview of how you are going to implement this project goes here
 1. [Watch Deliverable 2 Presentation Video](https://youtu.be/qCm0-tPQVZQ) 
 <br />1a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%202%20Presentation.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/SpotCheckAI/blob/main/documents/presentations/Sprint%202%20Presentation.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch MVP Demo](https://youtu.be/LEKiQF-oiPE)
+<br />1c. [Watch MVP Demo](https://youtu.be/ZlA84M-7EZ8)
 
 
 ### Sprint Burndown Charts and Completed Tasks
