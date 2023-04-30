@@ -122,7 +122,7 @@ An overview of how you are going to implement this project goes here
 ***
 
 
-## CS691 - Spring 2023 Deliverables
+## CS691/CS692 - Spring 2023 Deliverables
 
 
 ### Presentations (Sprint Reviews)
